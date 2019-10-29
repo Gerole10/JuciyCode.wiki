@@ -1,4 +1,4 @@
 Welcome to the JuciyCode wiki!
 1. [Actas de Reuniones](https://github.com/Gerole10/JuciyCode/wiki/Actas-de-reuniones)
 2. [Gestión de Casos de Uso](https://github.com/Gerole10/JuciyCode/wiki/Gesti%C3%B3n-de-Casos-de-Uso)
-3. [Gestión de Requisitos](https://github.com/Gerole10/JuciyCode/wiki/Gesti%C3%B3n-de-Requisitos)
+3. [Gestión de Requisitos Globales](https://github.com/Gerole10/JuciyCode/wiki/Gesti%C3%B3n-de-Requisitos)
