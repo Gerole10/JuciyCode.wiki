@@ -221,4 +221,4 @@ _Entre [] los requisitos a los que hacen referencia_
 
 **Debido a la incompatibilidad a la hora de mostrar la información en formato de tabla en la página de GitHub adjuntamos un link a un documento de Google Drive:**
 
-[PUD TallerAPedales](https://github.com/Gerole10/JuciyCode/wiki/Proceso-unificado-de-desarrollo-del-proyecto-software-TallerAPedales)
+[PUD TallerAPedales](https://docs.google.com/document/d/1yK5bN9rPhgHh0jnXH3_srYsoHffPv8w5GWV23yoe4BE/edit?usp=sharing)
