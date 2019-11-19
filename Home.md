@@ -84,7 +84,7 @@ Los objetivos cumplidos de esta sesión han sido:
 
 ## Versiones de Análisis de requisitos
 
-Versión 1.1
+### Versión 1.1
 1. Reservar un box para un cliente.
 2. Mostrar los diez turnos de cada box que tiene al dia.
 3. Asignar un box a un cliente.
@@ -108,7 +108,7 @@ que vuelva a estar libre.
 de dicho box.
 21. Lanzar petición al almacén de las piezas cuando estas estén todas disponibles para la reparación de un box.
 
-Versión 1.2
+### Versión 1.2
 1. Reservar un box para un cliente.
 2. Mostrar los diez turnos de cada box que tiene al dia.
 3. Asignar un box a un cliente.
@@ -144,7 +144,7 @@ Versión 1.2
 * Tiempo medio de preparación para que quede el box libre.
 30. Las estadísticas deberán poderse generar por taller o por ciudad.
 
-Versión 1.3:
+### Versión 1.3:
 1. Reservar un box para un cliente.
 2. Mostrar los diez turnos de cada box que tiene al día.
 3. Asignar un box a un cliente.
@@ -181,7 +181,7 @@ Versión 1.3:
 
 ## Versiones de Casos de Uso
 
-Vesión 1.1:
+### Vesión 1.1:
 _Entre [] los requisitos a los que hacen referencia_
 1. Visualización de los turnos de cada box. [2]
 2. Asignar cliente y mecánico a un box. [3,4]
@@ -195,7 +195,7 @@ _Entre [] los requisitos a los que hacen referencia_
 10. Elegir método de pago. [26]
 11. Generar estadísticas. [27,28]
 
-Versión 1.2:
+### Versión 1.2:
 _Entre [] los requisitos a los que hacen referencia_
 1. Visualización de los turnos de cada box. [2]
 2. Asignar cliente y mecánico a un box. [3,4]
@@ -208,7 +208,7 @@ _Entre [] los requisitos a los que hacen referencia_
 9. Elegir método de pago. [26]
 10. Generar estadísticas. [27,28]
 
-Versión 1.3:
+### Versión 1.3:
 _Entre [] los requisitos a los que hacen referencia_
 1. Asignar cliente/mecánico a un box y visualización de dichos turnos. [2,3,4]
 2. Cambiar estado de los boxes. [1,5-14]
@@ -217,3 +217,8 @@ _Entre [] los requisitos a los que hacen referencia_
 5. Funcionalidades pago y estadísticas. [25-28]
 
 
+## Proyecto unificado de desarrollo proyecto TallerAPedales
+
+**Debido a la incompatibilidad a la hora de mostrar la información en formato de tabla en la página de GitHub adjuntamos un link a un documento de Google Drive:**
+
+[PUD TallerAPedales](https://github.com/Gerole10/JuciyCode/wiki/Proceso-unificado-de-desarrollo-del-proyecto-software-TallerAPedales)
