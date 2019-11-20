@@ -10,30 +10,11 @@ Welcome to the JuciyCode wiki!
 > Este apartado del repositorio está destinado a poder mostrar un seguimiento de todo el trabajo aportado en el proyecto TallerAPedales
 ***
 
-## Actas de reuniones
+El día _08/10/2019_ se hizo la primera reunión de la que se tiene constancia en el documento de actas de [actas de reuniones](https://docs.google.com/document/d/1BF8IXnvbSpwLLoCbNhcqebjm1QwJbIKaIT3oJ1LKrlE/edit) de la que el principal objetivo a parte de los que hay en el mismo acta fue la conexión de los integrantes del grupo a GitHub y los primeros pasos en la web de la empresa.
 
-Los asistentes a la reunión del día _08/10/2019_ fueron:
-* José Luis Ruiz Catalán
-* José Otero Aguado
-* Diego Martínez Gómez
-* Germán Rolando León
-Los objetivos cumplidos de esta sesión han sido:
-1. Conexión con GitHub con todos los componentes del grupo.
-2. Primeros pasos en la página web como pueden ser la estructura y las primeras ideas y conexiones con los demás apartados de la misma.
-3. Creación del proyecto Java para el programa del Taller de coches.
-4. Subida del proyecto Java a GitHub.
-5. Lectura y comprensión del los documentos de moodle de la sesión de hoy.
-6. Actualización de la Wiki de GitHub después de la reunión.
+El día _15/10/2019_ se hizo la segunda reunión de la que se tiene constancia en el documento de [actas de reuniones](https://docs.google.com/document/d/1BF8IXnvbSpwLLoCbNhcqebjm1QwJbIKaIT3oJ1LKrlE/edit) de la que el principal objetivo cumplido a parte de los mencionados en el documento de actas fue el primer planteamiento de la arquitectura del proyecto  la primera lectura del problema para el análisis de requisitos.
 
-Los asistentes a la reunión del día _15/10/2019_ fueron:
-* José Luis Ruiz Catalán
-* José Otero Aguado
-* Diego Martínez Gómez
-* Germán Rolando León
-Los objetivos cumplidos de esta sesión han sido:
-1. Instalar Maven y generar las primeras estructuras.
-2. Análisis de requisitos para posteriormente sacar los casos de uso.
-3. Planificación de la Arquitectura del proyecto.
+El día _22/10/2019_ se hizo la siguiente reunión de la que se tiene constancia en el documento de [actas de reuniones](https://docs.google.com/document/d/1BF8IXnvbSpwLLoCbNhcqebjm1QwJbIKaIT3oJ1LKrlE/edit) de la que el principal objetivo cumplido a parte de los mencionados en el documento de actas fue la [primera version del analisis de requisitos](https://docs.google.com/document/d/13TcpGZp2rkRVMabUYtfJlGn4h0MbJaNTPUILG2fGk2s/edit) además del inicio de la planificación del proyecto según el proyecto unificado de desarrollo.
 
 Los asistentes a la reunión del día _22/10/2019_ fueron:
 * José Luis Ruiz Catalán
