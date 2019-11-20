@@ -222,3 +222,5 @@ _Entre [] los requisitos a los que hacen referencia_
 **Debido a la incompatibilidad a la hora de mostrar la información en formato de tabla en la página de GitHub adjuntamos un link a un documento de Google Drive:**
 
 [PUD TallerAPedales](https://docs.google.com/document/d/1yK5bN9rPhgHh0jnXH3_srYsoHffPv8w5GWV23yoe4BE/edit?usp=sharing)
+
+El día _20/11/2019_ se vuelve a hacer un commit de la iteración 1 debido a un error con el uso de Maven que ha provocado un retraso.
